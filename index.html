@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { margin: 0; padding: 0; background: black; }
+    .tradingview-widget-container { height: 100vh; width: 100%; }
+  </style>
+</head>
+<body>
+
+<!-- TradingView Widget BEGIN -->
+<div class="tradingview-widget-container" style="height:100%;width:100%">
+  <div class="tradingview-widget-container__widget" style="height:calc(100% - 32px);width:100%"></div>
+  <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/XAUUSD/?exchange=OANDA" rel="noopener nofollow" target="_blank"><span class="blue-text">XAUUSD chart</span></a></div>
+  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+  {
+    "allow_symbol_change": true,
+    "calendar": false,
+    "details": false,
+    "hide_side_toolbar": true,
+    "hide_top_toolbar": false,
+    "hide_legend": false,
+    "hide_volume": false,
+    "hotlist": false,
+    "interval": "60",
+    "locale": "en",
+    "save_image": true,
+    "style": "1",
+    "symbol": "OANDA:XAUUSD",
+    "theme": "dark",
+    "timezone": "Etc/UTC",
+    "backgroundColor": "rgba(0, 0, 0, 1)",
+    "gridColor": "rgba(242, 242, 242, 0)",
+    "watchlist": [],
+    "withdateranges": false,
+    "compareSymbols": [],
+    "studies": [],
+    "autosize": true
+  }
+  </script>
+</div>
+<!-- TradingView Widget END -->
+
+</body>
+</html>
